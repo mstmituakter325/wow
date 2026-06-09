@@ -1,0 +1,6 @@
+{
+  "name": "Wow Mobile Company",
+  "description": "Canadian Recruitment and Visa Management Platform providing streamlined immigration and international hiring solutions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
